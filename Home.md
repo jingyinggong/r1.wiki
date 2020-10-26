@@ -1,4 +1,4 @@
-{code:java}
+```
 -(BOOL) testChinese: (NSString*) str {
     unichar chinese;
     BOOL bl = NO;
@@ -36,4 +36,4 @@
 
 
 @end
-{/code}
+```
