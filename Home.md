@@ -1,4 +1,5 @@
-`-(BOOL) testChinese: (NSString*) str {
+{code:java}
+-(BOOL) testChinese: (NSString*) str {
     unichar chinese;
     BOOL bl = NO;
     for(int i = 0; i < [str length]; i++) {
@@ -34,4 +35,5 @@
 }
 
 
-@end`
+@end
+{/code}
